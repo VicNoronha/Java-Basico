@@ -7,7 +7,7 @@ public class SwitchCase {
 
         Scanner scan = new Scanner(System.in);
         System.out.println("Entre com o dia da semana");
-        int diaSemana = scan.nextInt();
+        Integer diaSemana = scan.nextInt();
 
         if (diaSemana == 1){
             System.out.println("Domingo");
@@ -31,8 +31,13 @@ public class SwitchCase {
         switch (diaSemana){
             // Tirar dúvida sobre esse bloco de código, a IDE
             // Sugeriu Try/Catch
-            case 1: System.out.println("Domingo");break;
-            case 2: System.out.println("Segunda");break;
+            case 1:
+                System.out.println("Domingo");
+            //    break;
+
+            case 2:
+                System.out.println("Segunda");
+                break;
             case 3: System.out.println("Terça");break;
             case 4: System.out.println("Quarta");break;
             case 5: System.out.println("Quinta");break;

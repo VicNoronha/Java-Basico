@@ -10,7 +10,7 @@ public class Exer04 {
         String input = scan.next();
 
         switch (input){
-            // No java atual precisamos colocar a letra maiúscula e
+            // No java atual precisamos colocar a letra maiú scula e
             // e minúscula para fazer a comparação?
             case "a":
             case "e":
